@@ -1,0 +1,32 @@
+# Resumen de metadatos de la imagen de la portada (ExifTool 13.55)
+# Archivo analizado: legacy.png
+# Captura completa: 05-evidence/07-exiftool.png
+
+ExifTool Version Number         : 13.55
+File Name                       : legacy.png
+File Size                       : 1385 kB
+File Type                       : PNG
+File Type Extension             : png
+MIME Type                       : image/png
+Image Width                     : 1400
+Image Height                    : 768
+Bit Depth                       : 8
+Color Type                      : RGB
+Compression                     : Deflate/Inflate
+Filter                          : Adaptive
+Interlace                       : Noninterlaced
+Raw Profile Type App 1          : (Binary data 12329 bytes, use -b option to extract)
+Datecreate                      : 2026-10-30T23:08:18+00:00
+Datemodify                      : 2026-10-30T23:08:18+00:00
+Datetimestamp                   : 2026-10-30T23:08:18+00:00
+Exif Byte Order                 : Big-endian (Motorola, MM)
+Orientation                     : Horizontal (normal)
+X Resolution                    : 72
+Y Resolution                    : 72
+Resolution Unit                 : inches
+Y Cb Cr Positioning             : Centered
+Image Size                      : 1400x768
+Megapixels                      : 1.1
+
+# Resultado: metadatos normales de un PNG; sin flag, credenciales ni comentario oculto.
+# El bloque "Raw Profile Type App 1" (12329 bytes) no aportó nada al camino de resolución.

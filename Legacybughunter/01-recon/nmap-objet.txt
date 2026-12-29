@@ -1,0 +1,4 @@
+# Nmap 7.993 scan initiated Tue Dec 29 00:04:46 2026 as: /usr/lib/nmap/nmap -sCV -p22,80 -oG objet 172.17.0.2
+Host: 172.17.0.2 (172.17.0.2)	Status: Up
+Host: 172.17.0.2 (172.17.0.2)	Ports: 22/open/tcp//ssh//OpenSSH 8.9p1 Ubuntu 3ubuntu0.18 (Ubuntu Linux; protocol 2.0)/, 80/open/tcp//http//Apache httpd 2.4.52 ((Ubuntu))/
+# Nmap done at Tue Dec 29 00:04:53 2026 -- 1 IP address (1 host up) scanned in 7.53 seconds

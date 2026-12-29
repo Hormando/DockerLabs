@@ -1,0 +1,5 @@
+Matching Defaults entries for legacy on d4bbacd1683b:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/snap/bin, use_pty
+
+User legacy may run the following commands on d4bbacd1683b:
+    (ALL) NOPASSWD: /usr/bin/env

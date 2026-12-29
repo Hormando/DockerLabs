@@ -1,0 +1,52 @@
+# Salida de: strings legacy | head -n 50
+# (transcripción de la captura 05-evidence/10-strings-legacy.png)
+
+/lib64/ld-linux-x86-64.so.2
+__gmon_start__
+_ITM_deregisterTMCloneTable
+_ITM_registerTMCloneTable
+cob_set_cancel
+cob_fatal_error
+cob_check_version
+cob_module_global_enter
+cob_init
+cob_display
+cob_stop_run
+cob_accept
+cob_cmp
+__cxa_finalize
+__libc_start_main
+memset
+__stack_chk_fail
+libcob.so.4
+libcob.so.6
+libc.so.6
+_edata
+_IO_stdin_used
+__data_start
+_end
+__bss_start
+GLIBC_2.4
+GLIBC_2.34
+GLIBC_2.2.5
+PTE1
+u+UH
+@}.HH
+=========================================
+                LEGACY
+=========================================
+Username:
+Password:
+hacker
+[+] Esta historia continua.
+Flag: DL{ningun sistema es seguro}
+[-] ACCESO DENEGADO.
+3.1.2
+/tmp/legacy.cbl
+REDJOHN-LOGIN
+Oct 31 2026 00:06:08
+...
+GCC: (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+COB_A_MALLOC __attribute__((malloc))
+cobexit(x) cob_stop_run (x)
+cobinit() cob_extern_init ()
