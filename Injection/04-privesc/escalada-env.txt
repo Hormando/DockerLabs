@@ -1,0 +1,4 @@
+dylan@5b7f0ec329ca:~$ /usr/bin/env /bin/bash -p
+bash-5.1# whoami
+root
+bash-5.1#

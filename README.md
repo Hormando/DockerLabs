@@ -11,6 +11,7 @@ Cada máquina está documentada con su reconocimiento, enumeración, explotació
 | Máquina | Dificultad | SO | Categorías | Fecha | Writeup |
 | :--- | :---: | :---: | :--- | :---: | :---: |
 | **Legacybughunter** | Fácil | Linux (Ubuntu 22.04) | Enumeración web · Análisis de binarios · COBOL/GnuCOBOL · Fuerza bruta SSH · Escalada vía `sudo`/GTFOBins | 2026-12-29 | [Ver writeup](Legacybughunter/README.md) |
+| **Injection** | Fácil | Linux (Ubuntu 22.04) | Inyección SQL · Bypass de autenticación · DevTools · Enumeración SUID · Escalada con `env`/GTFOBins | 2026-12-30 | [Ver writeup](Injection/README.md) |
 
 ## Estructura del repositorio
 
@@ -18,12 +19,19 @@ Cada máquina está documentada con su reconocimiento, enumeración, explotació
 DockerLabs/
 ├── README.md
 ├── .gitignore
-└── Legacybughunter/
+├── Legacybughunter/
+│   ├── README.md                 # Writeup completo
+│   ├── 01-recon/                 # Nmap y salidas de reconocimiento
+│   ├── 02-enumeration/           # Web, metadatos, Gobuster, strings
+│   ├── 03-exploitation/          # Wordlist, Hydra y acceso inicial
+│   ├── 04-privesc/               # Enumeración local, sudo y root
+│   └── 05-evidence/              # Capturas de pantalla de la sesión
+└── Injection/
     ├── README.md                 # Writeup completo
-    ├── 01-recon/                 # Nmap y salidas de reconocimiento
-    ├── 02-enumeration/           # Web, metadatos, Gobuster, strings
-    ├── 03-exploitation/          # Wordlist, Hydra y acceso inicial
-    ├── 04-privesc/               # Enumeración local, sudo y root
+    ├── 01-recon/                 # Nmap y cabeceras HTTP
+    ├── 02-enumeration/           # Gobuster y enumeración web
+    ├── 03-exploitation/          # Payload SQLi, bypass con DevTools y notas
+    ├── 04-privesc/               # sudo, find SUID y escalada con env
     └── 05-evidence/              # Capturas de pantalla de la sesión
 ```
 
