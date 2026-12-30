@@ -1,0 +1,2 @@
+dylan@5b7f0ec329ca:~$ sudo -l
+-bash: sudo: command not found
